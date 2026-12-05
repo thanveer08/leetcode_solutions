@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/thanveer08/leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/thanveer08/leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/thanveer08/leetcode_solutions/tree/master/0049-group-anagrams) |
+| [0115-distinct-subsequences](https://github.com/thanveer08/leetcode_solutions/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/thanveer08/leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0516-longest-palindromic-subsequence](https://github.com/thanveer08/leetcode_solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/thanveer08/leetcode_solutions/tree/master/0583-delete-operation-for-two-strings) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/thanveer08/leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/thanveer08/leetcode_solutions/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/thanveer08/leetcode_solutions/tree/master/0063-unique-paths-ii) |
+| [0115-distinct-subsequences](https://github.com/thanveer08/leetcode_solutions/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/thanveer08/leetcode_solutions/tree/master/0120-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/thanveer08/leetcode_solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/thanveer08/leetcode_solutions/tree/master/0198-house-robber) |
