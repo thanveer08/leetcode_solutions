@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/thanveer08/leetcode_solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1095-find-in-mountain-array](https://github.com/thanveer08/leetcode_solutions/tree/master/1095-find-in-mountain-array) |
 | [1463-cherry-pickup-ii](https://github.com/thanveer08/leetcode_solutions/tree/master/1463-cherry-pickup-ii) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/thanveer08/leetcode_solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/thanveer08/leetcode_solutions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/thanveer08/leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/thanveer08/leetcode_solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/thanveer08/leetcode_solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## String
 |  |
 | ------- |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/thanveer08/leetcode_solutions/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/thanveer08/leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/thanveer08/leetcode_solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/thanveer08/leetcode_solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/thanveer08/leetcode_solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Sorting
 |  |
